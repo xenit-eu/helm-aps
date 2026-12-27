@@ -96,7 +96,7 @@ activitiAdmin:
   image:
     registry: 'docker.io'
     repository: 'alfresco/process-services-admin'
-    tag: '24.2.0'
+    tag: '24.7.1'
   strategy:
     type: RollingUpdate
   resources:
